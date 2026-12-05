@@ -1,0 +1,15 @@
+# Project defaults. Codex loads this file only for trusted projects.
+model = "gpt-6-luna"
+model_reasoning_effort = "low"
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 1
+
+[agents.solver]
+description = "Senior developer for complex debugging, architecture, difficult integrations, multi-file changes, and performance work."
+config_file = "agents/solver.toml"
+
+[agents.reviewer]
+description = "Read-only code auditor for implementation diffs, regressions, security risks, edge cases, and missing tests."
+config_file = "agents/reviewer.toml"
