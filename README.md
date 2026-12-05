@@ -1,6 +1,17 @@
 # Corvena Healthcare
 
-Project setup for a new web application. Application requirements, framework, and source code have not been added yet.
+An informational website for Corvena Healthcare, a consumer-focused healthcare, nutrition and wellness company based in India.
+
+## Website
+
+The site is built with plain HTML, CSS and JavaScript. It has no framework or package dependencies and can be hosted as a static site.
+
+- index.html contains the page content and structure.
+- styles.css contains the responsive visual styles.
+- script.js handles the mobile navigation, current year and contact form.
+- assets/ contains the supplied Corvena Healthcare wordmark, CH favicon, Syntropic Nutrition logo and product photograph.
+
+The contact form validates its fields and opens the visitor's email application with a prefilled message to Corvena. The visitor sends the message from that application.
 
 ## Codex environment
 
